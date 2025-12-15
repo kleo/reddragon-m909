@@ -1,0 +1,28 @@
+# Red Dragon Emperor M909-RGB USB Mouse Reverse Engineering
+# VERSION V1.0.0
+# CATEGORY: WIRED GAMING MOUSE
+# MODEL: M909
+
+started with setting up virtualbox and usb mouse passthrough
+
+then configure wireshark to capture packets through usbmon0
+
+continued on tshark to easily copy Data Fragments from the terminal
+
+tshark -i usbmon0 -Y 'usb.bus_id == 1 && usb.device_address == 6'
+
+tested full lighted red the same with all brightness level (low,medium,high)
+
+slight difference in light off capture
+
+tested breathing red the same with all brightness level (low,medium,high)
+
+tested breating red the same with all breathing speed (low,medium, high)
+
+tested rainbow brightness level the same 
+tested rainbow breathing speed the same 
+
+resources:
+https://github.com/dokutan/mouse_m908
+https://github.com/GrbavaCigla/opendragon/blob/master/research/m909/light_rotation.txt
+https://wiki.wireshark.org/CaptureSetup/USB#windows # capture and debug USB traffic on a virtual Windows machine under VirtualBox
